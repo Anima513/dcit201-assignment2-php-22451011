@@ -7,8 +7,7 @@ Repository link: https://github.com/anima513/dcit201-assignment2-php-22451011.gi
 
 ## Question 1 – Encapsulation
 
-Run: cd q1-encapsulation 
-     php index.php
+After opening the terminal, Run: type "cd q1-encapsulation". press "ENTER" and type "php index.php". press "ENTER" again.
 
 ### Output
 
@@ -40,8 +39,7 @@ A private property can only be accessed inside the class that owns it. A readonl
 
 ## Question 2 – Inheritance
 
-Run: cd q2-inheritance
-     php index.php
+After opening the terminal, Run: type "cd q2-inheritance". press "ENTER" and type "php index.php". press "ENTER" again.
 
 ### Output
 
@@ -76,8 +74,7 @@ The method is marked `final`, so child classes are not allowed to override it. T
 
 ## Question 3 – Polymorphism
 
-Run: cd q3-polymorphism
-     php index.php
+After opening the terminal, Run: type "cd q3-polymorphism". press "ENTER" and type "php index.php". press "ENTER" again.
 
 ### Output
 
@@ -100,8 +97,7 @@ To add a gift voucher, I would create a `GiftVoucher` class that implements `Pay
 
 ## Question 4 – Abstraction
 
-Run: cd q4-abstraction 
-     php index.php
+After opening the terminal, Run: type "cd q4-abstraction". press "ENTER" and type "php index.php". press "ENTER" again. 
 
 The program prints both reports and creates these files:
 
